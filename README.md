@@ -10,9 +10,25 @@ Criei um fluxo de conferência de extratos e faturas. A pessoa revisa lançament
 
 **[Experimentar a demonstração →](https://nnathanvieira.github.io/gestao-operacional-bi/portfolio/meu-horizonte/)**
 
-Abra **Faturas e extratos** e inclua tudo para localizar as divergências. Revise os itens e confirme a seleção para comparar o saldo com o planejamento.
+## Experimente o fechamento do mês
 
-> Dados fictícios. A simulação foi criada para o portfólio e funciona localmente no navegador. Para testar sem internet, salve [demo.html](demo.html) e abra o arquivo.
+1. Na **Visão geral**, abra **Retomar conferência**. Compare a seleção sugerida com **Incluir tudo**.
+2. Veja quais registros vieram do extrato e quais vieram da fatura. Revise as categorias, salve o rascunho e retome a conferência.
+3. Volte à seleção sugerida e confirme. Compare o efeito no caixa e nas despesas. É possível reabrir uma importação intacta e rever a decisão.
+4. Em **Cadastros e edições**, crie uma compra parcelada. Confira na projeção como o compromisso se distribui pelos próximos meses.
+
+> Dados fictícios. A demonstração funciona no navegador, com referência em 18 de junho de 2027. A importação usa exemplos prontos de extratos e faturas. Nenhum arquivo bancário ou senha é solicitado. Recarregar restaura o cenário. Para testar offline, salve [demo.html](demo.html).
+
+## Seis áreas para acompanhar as decisões
+
+| Área | O que explorar |
+| --- | --- |
+| Visão geral | Caixa, aplicações, categorias, evolução mensal e projeções |
+| Movimentações e planejamento | Previsto e realizado, vínculos, correções, busca e exportação CSV |
+| Objetivos | Metas anuais, progresso, contribuições e valor restante por mês |
+| Cadastros e edições | Registros individuais, recorrência, parcelas, saldos, importação e ajustes em lote |
+| Conferência | Alertas de duplicidade, revisão, rascunhos e recuperação de registros |
+| Ajuda | Orientações e atalhos para testar o fluxo |
 
 ## Decisão de projeto
 
@@ -27,7 +43,7 @@ Um pagamento de fatura e as compras que ele liquida aparecem em fontes diferente
 | Mercado repetido | R$ 180 | Conferir antes de incluir |
 | Pagamento de fatura | R$ 240 | Liquidação das compras |
 
-A seleção inicial soma R$ 330 em despesas. Ao incluir tudo, o total sobe para R$ 750. A diferença de R$ 420 ajuda a localizar os dois itens que exigem revisão.
+A seleção sugerida registra R$ 330 em despesas, dos quais R$ 90 saem diretamente da conta. Ao incluir tudo, a soma bruta chega a R$ 750. A despesa fica em R$ 510 por causa da compra repetida. O pagamento de R$ 240 entra apenas no caixa.
 
 **Gestão de produto.** Separei revisão e confirmação para reduzir o risco de alterar o saldo por engano. A pessoa consegue testar a decisão e reabrir a conferência sem duplicar o efeito no orçamento.
 
